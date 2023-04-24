@@ -59,3 +59,26 @@ For this example, we will install the Magento Opensource 2.4-develop branch from
 * Add the host entry as described by the script output.
 * Access Magento's frontend: [https://mage-mirror.loc/](https://mage-mirror.loc/)
 * Access Magento admin: [https://mage-mirror.loc/admin](https://mage-mirror.loc/admin) using the credentials displayed by the setup script.
+
+## Sharing This New Project With Your Colleagues.
+
+Clearly, you should not share details (e.g. client names and the auth.json) with the general public. For this reason, you should create a private fork of this repo and work in a branch which you never push/merge to this repository.
+
+Once you are working against your private fork of the repository, you are free to commit files to `./project/resources`. 
+
+BUT!! It is not recommended that you push large files (e.g. database backups) to Git. For this reason, the stack supports centralised storage of files in S3.
+
+Setup and permission administration of S3 (and the `s3cmd` command line tool) is outside the scope of this wiki. We will assume that you have created, and have write permissions to, an S3 bucket called `docker-stack`.
+
+**To change the above project from using "local" resources to resources stored in S3.**
+
+```bash
+# Upload the resources to S3
+s3cmd put --recursive ./project/resources/mage-mirror.loc s3://docker-stack/
+```
+
+* Edit the "# Project Variables" section of the project script `./project/mage_mirror`
+    * Change `resources_storage` to `'s3'`
+    * *(Optionally):* If your S3 bucket has another name you can specify it in this section like `s3_bucket='my-bucket';`
+* Run the script setup again: `./project/mage_mirror setup:all` (All resources should now download from S3).
+* *(Optionally:)* You can now delete the directory `./project/resources/mage-mirror.loc`
