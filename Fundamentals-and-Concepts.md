@@ -1,5 +1,3 @@
-# Fundamentals and Concepts
-
 ## Concepts/Principles.
 
 The Docker-Stack was created as nothing else was quite able to meet the requirements which Colin (@cmtickle) encountered.
