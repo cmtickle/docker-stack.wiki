@@ -43,4 +43,4 @@ You should now be able to access [https://my-first.localhost](https://my-first.l
 
 You should see details about PHP 8.1.
 
-(Optionally) You can now stop the PHP 7.4 container: `./bin/docker-compose stop php74`
+*(Optionally)* You can now stop the PHP 7.4 container: `./bin/docker-compose stop php74`
