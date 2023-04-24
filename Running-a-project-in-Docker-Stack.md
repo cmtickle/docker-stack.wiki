@@ -29,7 +29,8 @@ You should see details about PHP 7.4.
 ## Change [https://my-first.localhost](https://my-first.localhost/) to use PHP 8.1
 This scenario demonstrates: 
 * Changing the PHP version of a host
-* Updating a container.
+* Manually refreshing/updating a container.
+* Manually stopping a container.
 
 ***
 
