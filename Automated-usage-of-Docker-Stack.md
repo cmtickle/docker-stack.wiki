@@ -68,9 +68,9 @@ Once you are working against your private fork of the repository, you are free t
 
 BUT!! It is not recommended that you push large files (e.g. database backups) to Git. For this reason, the stack supports centralised storage of files in S3.
 
-Setup and permission administration of S3 (and the `s3cmd` command line tool) is outside the scope of this wiki. We will assume that you have created, and have write permissions to, an S3 bucket called `docker-stack`.
-
 **To change the above project from using "local" resources to resources stored in S3.**
+
+Setup and permission administration of S3 (and the `s3cmd` command line tool) is outside the scope of this wiki. We will assume that you have created, and have write permissions to, an S3 bucket called `docker-stack`.
 
 ```bash
 # Upload the resources to S3
