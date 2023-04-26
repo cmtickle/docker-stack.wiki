@@ -11,7 +11,7 @@ Welcome to (the) Docker-Stack.
 
 :-1: **Docker-Stack is not:**
 * The only option to setting up a Magento development stack.
-* Always The easiest/quickest way to set up your Magento development stack.
+* Always the easiest/quickest way to set up your Magento development stack.
 
 Thanks for your interest in this project, I hope you find it useful in some way (even if the only part you use is the Redis configuration files :smile:)
 
