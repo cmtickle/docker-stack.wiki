@@ -1,4 +1,4 @@
-Welcome to (the) docker-stack.
+Welcome to (the) Docker-Stack.
 
 :+1: **Docker-Stack is:**
 * A docker-based LEMP (Linux, Nginx, MySQL, and PHP) stack primarily built to enable the development of PHP applications.
@@ -14,5 +14,7 @@ Welcome to (the) docker-stack.
 * Always The easiest/quickest way to set up your Magento development stack.
 
 Thanks for your interest in this project, I hope you find it useful in some way (even if the only part you use is the Redis configuration files :smile:)
+
+The [README](../../tree/master/README.md) is a good place to find information for now. I'll gradually move a lot of that information to this wiki.
 
 Colin (@cmtickle)
