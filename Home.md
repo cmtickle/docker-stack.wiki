@@ -3,7 +3,7 @@ Welcome to (the) Docker-Stack.
 :+1: **Docker-Stack is:**
 * A docker-based LEMP (Linux, Nginx, MySQL, and PHP) stack primarily built to enable the development of PHP applications.
 * A single set of containers for hosting many projects (it's like shared hosting in Docker).
-* Optimised, and with helper scripts for, Magento.
+* Optimised for performance, and with helper scripts for, Magento.
 * A way to achieve automated project setup with centralised database backups and configuration.
 * A tool to enable learning (of Docker, Linux, Bash, LEMP and associated software), collaboration and experimentation.
 * Highly flexible.
